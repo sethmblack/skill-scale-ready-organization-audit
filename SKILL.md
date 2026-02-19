@@ -3,7 +3,7 @@ name: scale-ready-organization-audit
 description: Audit organizational processes, structures, and culture for scalability. Identify what will break at 10x current size and design systems that scale.
 license: MIT
 metadata:
-  version: 1.0.4913
+  version: 1.0.4914
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
